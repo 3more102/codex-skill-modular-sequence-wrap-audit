@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "ambiguous": 1,
+    "backward": 0,
+    "consecutive": 0,
+    "duplicate": 0,
+    "gap": 0,
+    "unknown": 2
+  },
+  "coverage": "partial",
+  "interpretation": "Bounded modular differences only; not proof of packet loss, capture completeness, or unique physical event ordering.",
+  "max_step": 5,
+  "modulus": 16,
+  "observation_count": 4,
+  "review_reasons": [
+    "partial_coverage",
+    "unknown_observation",
+    "outside_declared_step_bound"
+  ],
+  "schema_version": 1,
+  "status": "REVIEW",
+  "transitions": [
+    {
+      "from_index": 0,
+      "from_value": 0,
+      "kind": "ambiguous",
+      "signed_step": null,
+      "to_index": 1,
+      "to_value": 8,
+      "unobserved_values": null
+    },
+    {
+      "from_index": 1,
+      "from_value": 8,
+      "kind": "unknown",
+      "signed_step": null,
+      "to_index": 2,
+      "to_value": null,
+      "unobserved_values": null
+    },
+    {
+      "from_index": 2,
+      "from_value": null,
+      "kind": "unknown",
+      "signed_step": null,
+      "to_index": 3,
+      "to_value": 2,
+      "unobserved_values": null
+    }
+  ],
+  "unobserved_values_in_forward_gaps": 0
+}
